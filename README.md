@@ -27,7 +27,8 @@ obj.mech(r)
 ```
 ## Output
 
-<img width="595" height="208" alt="{2DC1E937-2F37-4023-A11E-03FE1F070F46}" src="https://github.com/user-attachments/assets/f1252b6e-57d2-41e0-8efa-43d12e9e7fbf" />
+<img width="927" height="191" alt="image" src="https://github.com/user-attachments/assets/7a615eaa-b9c9-463d-b157-e7ad022eb1c5" />
+
 
 ## Result
 Thus, the Python program to calculate the area of a circle using a class and method was successfully implemented and executed, and the output was verified.
@@ -58,7 +59,8 @@ print(f"The merged dictionary is: {merge()}")
 ```
 ## Output
 
-<img width="732" height="219" alt="{EB54FE64-794C-4438-8C79-31B45956A03B}" src="https://github.com/user-attachments/assets/1dd5a83d-a4b7-4624-8f80-fffcba887ac8" />
+<img width="926" height="282" alt="image" src="https://github.com/user-attachments/assets/1aaf39e8-752a-4e65-81b0-61d58b5c88f4" />
+
 
 ## Result
 Thus, the Python program to merge two dictionaries using the ** unpacking operator was successfully implemented and executed, and the output was verified.
@@ -104,7 +106,8 @@ print(f"The dictionary sorted by values is: {sorted_values}")
 ```
 ## Sample Output
 
-<img width="1012" height="219" alt="image" src="https://github.com/user-attachments/assets/18045145-6e0e-4942-a70c-593f9bb77faf" />
+<img width="922" height="281" alt="image" src="https://github.com/user-attachments/assets/d88c1c41-5693-499a-a3fd-7bde9165a1eb" />
+
 
 ## Result
 Thus, the Python program to sort a dictionary by keys and values was successfully implemented and executed, and the output was verified.
@@ -132,7 +135,8 @@ except IndexError:
 ```
 ## Output
 
-<img width="486" height="225" alt="image" src="https://github.com/user-attachments/assets/250f142f-b8ef-4c92-ad15-293d87151271" />
+<img width="922" height="230" alt="image" src="https://github.com/user-attachments/assets/3d415a92-4702-4dfc-a906-7c60a844afdf" />
+
 
 ## Result
 Thus, the Python program to handle an IndexError using a try-except block was successfully implemented and executed, and the output was verified.
@@ -152,31 +156,26 @@ To write a Python program that counts the number of lines in a text file `story.
 
 ## 🧾 Program
 ```
-file = open("story.txt", "w")
-
-file.write("This is a story\n")
-file.write("Apple is red\n")
-file.write("Today is sunny\n")
-file.write("Banana is yellow\n")
-file.write("Tree is tall\n")
-
-file.close()
+with open("/tmp/story.txt", "w") as file:
+    file.write("This is a story\n")
+    file.write("Apple is red\n")
+    file.write("Today is sunny\n")
+    file.write("Banana is yellow\n")
+    file.write("Tree is tall\n")
 
 count = 0
 
-file = open("story.txt", "r")
+with open("/tmp/story.txt", "r") as file:
+    for line in file:
+        if not line.startswith('T'):
+            count += 1
 
-for line in file:
-    if line[0] != 'T':
-        count += 1
-
-file.close()
-
-print(f"The number of lines that do not start with 'T' is: {count}")
+print("The number of lines that do not start with 'T' is:", count)
 ```
 ## Output
 
-<img width="618" height="213" alt="{C07E7609-9F9E-4313-AD0E-62567A9B97FD}" src="https://github.com/user-attachments/assets/64899a94-d644-4673-8649-2cb3decd727c" />
+<img width="922" height="167" alt="image" src="https://github.com/user-attachments/assets/007b8f72-0382-4b17-9c36-f5a49ce56cca" />
+
 
 ## Result
 Thus, the Python program to count the number of lines in a file that do not start with the letter 'T' was successfully implemented and executed, and the output was verified.
